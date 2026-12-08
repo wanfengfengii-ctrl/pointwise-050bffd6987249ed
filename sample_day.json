@@ -1,0 +1,11 @@
+{
+  "sample_id": "riverbend-day-v1",
+  "edition": {"race_id": "riverbend-day", "checkpoints": ["S", "M", "F"], "penalties": {"P500": 500}},
+  "batch_id": "morning",
+  "board_id": "morning-signed",
+  "runners": [
+    {"runner_id": "甲", "issue_operation": "day-issue-a", "at_ms": [1000, 5000, 10000], "penalty_codes": []},
+    {"runner_id": "乙", "issue_operation": "day-issue-b", "at_ms": [2000, 6500, 11000], "penalty_codes": []},
+    {"runner_id": "丙", "issue_operation": "day-issue-c", "at_ms": [3000, 7000, 12000], "penalty_codes": ["P500"]}
+  ]
+}

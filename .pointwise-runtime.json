@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "api",
+  "setup": [],
+  "verify": ["python3", "-B", "check_project.py"],
+  "demo": ["python3", "-B", "service.py", "demo"],
+  "start": ["python3", "-B", "brief_replay.py", "serve", "--host", "${POINTWISE_HOST}", "--port", "${POINTWISE_PORT}"],
+  "readiness_path": "/editions/E1"
+}
